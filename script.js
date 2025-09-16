@@ -1,5 +1,5 @@
 //your code here
-    function MajorityElement(array){
+    function majorElement(array){
         let cand=0;
         let count=0;
 
@@ -15,4 +15,11 @@
         }
    return cand;
     }
-  let res=  MajorityElement([2, 1, 2]);
+
+let res = majorElement([2, 1, 2]);
+console.log(res); 
+
+
+module.exports = { majorElement };
+
+
