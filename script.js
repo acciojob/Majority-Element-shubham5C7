@@ -16,10 +16,7 @@
    return cand;
     }
 
-let res = majorElement([2, 1, 2]);
-console.log(res); 
-
-
+let res = majorElement(array);
 module.exports = { majorElement };
 
 
